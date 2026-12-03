@@ -8881,3 +8881,53 @@ html[data-theme="soft"] .settings-theme-option.selected {
   border-color: var(--lavender-primary) !important;
   background: #f3ecff !important;
 }
+@media (max-width: 768px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* EXPERIÊNCIA DE APP NO CELULAR */
+
+html {
+  width: 100%;
+  min-height: 100%;
+  background: #fff9fd;
+}
+
+body {
+  width: 100%;
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  margin: 0;
+  background: #fff9fd;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+@media (max-width: 768px) {
+  html,
+  body {
+    overscroll-behavior-y: none;
+  }
+
+  body {
+  }
+
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+.app-shell {
+  padding-top: env(safe-area-inset-top);
+  padding-bottom: env(safe-area-inset-bottom);
+}
