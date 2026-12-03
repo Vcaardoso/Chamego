@@ -2,32 +2,30 @@
 <!doctype html>
 <html lang="pt-BR">
   <head>
+   <!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
     <meta charset="UTF-8" />
+    
+    <!-- 1. SUBSTITUA a linha <meta name="viewport"...> que já existe aí por esta: -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
 
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
-    />
-
-    <meta name="theme-color" content="#fff9fd" />
-    <meta name="background-color" content="#fff9fd" />
-
-    <meta name="mobile-web-app-capable" content="yes" />
+    <!-- 2. COLE estas linhas logo abaixo dela (ainda dentro do <head>): -->
     <meta name="apple-mobile-web-app-capable" content="yes" />
-    <meta
-      name="apple-mobile-web-app-status-bar-style"
-      content="black-translucent"
-    />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Nome do Seu App" />
+    
+    <!-- 3. Ícone da tela inicial (coloque uma imagem .png de 180x180 na pasta public com esse nome) -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 
-    <meta
-      name="description"
-      content="Um cantinho especial feito com amor."
-    />
-
-    <link rel="icon" type="image/png" href="/chamego-192.png" />
-    <link rel="apple-touch-icon" href="/chamego-192.png" />
-
-    <title>Chamego 💗</title>
+    <title>Meu App</title>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
   </head>
 
   <body>
